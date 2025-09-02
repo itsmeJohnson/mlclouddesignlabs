@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Cloud Design Labs Inc.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+        }
+
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #4a90e2, #e64a90);
+        }
+
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border-radius: 12px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-primary {
+            background-image: linear-gradient(to right, #e64a90, #4a90e2);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+        }
+
+        .animated-link {
+            position: relative;
+        }
+        .animated-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #e64a90;
+            transition: width 0.3s ease-in-out;
+        }
+        .animated-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-[#0d1117]">
+
+    <!-- Navbar -->
+    <header class="py-6 px-4 md:px-8">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-wider">
+                <span class="gradient-text">ML Cloud Design Labs</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#services" class="animated-link">Services</a>
+                <a href="#expertise" class="animated-link">Expertise</a>
+                <a href="#contact" class="animated-link">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-button" class="text-gray-400 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 bg-[#161b22] rounded-md p-4">
+            <div class="flex flex-col space-y-4 text-center">
+                <a href="#services" class="block hover:text-[#e64a90] transition-colors duration-200">Services</a>
+                <a href="#expertise" class="block hover:text-[#e64a90] transition-colors duration-200">Expertise</a>
+                <a href="#contact" class="block hover:text-[#e64a90] transition-colors duration-200">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-16 md:py-24">
+
+        <!-- Hero Section -->
+        <section class="text-center mb-24 animate-fade-in">
+            <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight mb-4">
+                Transforming businesses with <span class="gradient-text">cutting-edge technology</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8">
+                We specialize in leveraging Microsoft technologies and functional automotive safety solutions to drive business success.
+            </p>
+            <a href="#contact" class="inline-block px-8 py-4 text-white font-medium rounded-full btn-primary shadow-lg">
+                Get a Free Quote
+            </a>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="mb-24">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                Our Services
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Azure Development Card -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <div class="mb-4 text-[#e64a90]">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud"><path d="M17.5 19H17a4.5 4.5 0 1 0-4.5-4.5c.02-.23.3-.43.5-.66a.75.75 0 0 1 1-1.25c.71-.24 1.4-.41 2.05-.5.68-.09 1.35-.11 2-.04a.75.75 0 0 1 .5.75c0 .35-.19.68-.5.9a.75.75 0 0 1-1.25 1c-.3.23-.5.43-.5.66A4.5 4.5 0 0 0 17.5 19Z"/><path d="M12.5 19A4.5 4.5 0 0 0 8 14.5c0-.01-.01-.02-.02-.03-.1-.09-.2-.17-.3-.26a.75.75 0 0 1-1-1.3c.6-.45 1.1-.96 1.5-1.5a.75.75 0 0 1 1.25 1c.23.3.43.5.66.75c.34.46.68.91 1.05 1.35a.75.75 0 0 1-.5.75c-.35.19-.68.5-.9.75a4.5 4.5 0 0 0-3.5 1.5c.02-.23.3-.43.5-.66a.75.75 0 0 1 1-1.25c.71-.24 1.4-.41 2.05-.5c.68-.09 1.35-.11 2-.04a.75.75 0 0 1 .5.75c0 .35-.19.68-.5.9a.75.75 0 0 1-1.25 1c-.3.23-.5.43-.5.66A4.5 4.5 0 0 0 12.5 19Z"/><path d="M7.5 19A4.5 4.5 0 0 0 3 14.5c0-.01-.01-.02-.02-.03-.1-.09-.2-.17-.3-.26a.75.75 0 0 1-1-1.3c.6-.45 1.1-.96 1.5-1.5a.75.75 0 0 1 1.25 1c.23.3.43.5.66.75c.34.46.68.91 1.05 1.35a.75.75 0 0 1-.5.75c-.35.19-.68.5-.9.75A4.5 4.5 0 0 0 7.5 19Z"/><path d="M12 22v-8a2 2 0 0 1 2-2h4"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Azure Development Services</h3>
+                    <p class="text-gray-400 text-sm">
+                        Professional solutions for your cloud development needs. We build scalable and secure applications on Azure.
+                    </p>
+                </div>
+                <!-- DevOps Card -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <div class="mb-4 text-[#e64a90]">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket"><path d="M4.5 16.5c-1.22 0-2.5-1-2.5-2.5s1.28-2.5 2.5-2.5h15.22c1.22 0 2.28 1 2.28 2.5s-1.06 2.5-2.28 2.5H4.5Z"/><path d="M8 12.5v9"/><path d="M12 12.5v9"/><path d="M16 12.5v9"/><path d="M10 20.5v-7.5"/><path d="M14 20.5v-7.5"/><path d="M12 2.5v7.5"/><path d="M8 2.5v7.5"/><path d="M16 2.5v7.5"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">DevOps Solutions</h3>
+                    <p class="text-gray-400 text-sm">
+                        Streamlined processes for efficient software delivery. Expert guidance for your DevOps journey.
+                    </p>
+                </div>
+                <!-- Cloud Consulting Card -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <div class="mb-4 text-[#e64a90]">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pie-chart"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10Z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Cloud Consulting</h3>
+                    <p class="text-gray-400 text-sm">
+                        Tailored solutions designed to meet specific business needs, ensuring quality and performance.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="expertise" class="mb-24">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                Our Expertise
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://placehold.co/600x400/161b22/e6edf3?text=Microsoft+Technologies" alt="Microsoft Technologies Expertise" class="rounded-lg shadow-xl">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">
+                        Innovative Software Development Solutions
+                    </h3>
+                    <p class="text-gray-400 text-md leading-relaxed mb-4">
+                        With extensive experience, we specialize in leveraging Microsoft technologies to drive business success. Our expertise in Azure development and DevOps practices empowers organizations to build scalable, secure, and efficient solutions. We help businesses streamline operations, enhance collaboration, and accelerate their digital transformation through tailored solutions in the cloud.
+                    </p>
+                    <p class="text-gray-400 text-md leading-relaxed">
+                        We have over 15 years of software development experience and certifications, offering comprehensive Azure development solutions backed by our certified experts.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Functional Safety Sub-section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mt-16">
+                <div class="md:order-2">
+                    <img src="https://placehold.co/600x400/161b22/e6edf3?text=Functional+Safety" alt="Functional Safety Systems" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-2xl font-bold mb-4">
+                        Functional Automotive Safety Systems
+                    </h3>
+                    <p class="text-gray-400 text-md leading-relaxed mb-4">
+                        Driving Tomorrow’s Safety with Expert Functional Safety Solutions. With extensive automotive experience, including 11 years in passenger vehicle systems, we specialize in braking technologies and Advanced Driver Assistance Systems (ADAS). We bring over 7 years of ISO 26262 Functional Safety experience with a focus on safety lifecycle management, hazard analysis, and compliance documentation.
+                    </p>
+                    <ul class="list-disc list-inside text-gray-400">
+                        <li>Integrated Park Brake (IPB)</li>
+                        <li>Anti-lock Braking System (ABS) & Electronic Stability Program (ESP)</li>
+                        <li>Traction Control (TCS) & Hill Start Assist (HSA)</li>
+                        <li>Adaptive Cruise Control (ACC) & Lane Keeping Assist (LKA)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Let's Talk
+            </h2>
+            <p class="text-md text-gray-400 max-w-xl mx-auto mb-8">
+                Reach out for inquiries about our Azure development and DevOps services. We're here to help!
+            </p>
+            <form action="#" class="max-w-md mx-auto space-y-4">
+                <input type="text" placeholder="Your First Name" class="w-full px-4 py-3 bg-[#161b22] border border-[#30363d] rounded-md focus:outline-none focus:ring-2 focus:ring-[#e64a90]">
+                <input type="email" placeholder="Your Email Address*" class="w-full px-4 py-3 bg-[#161b22] border border-[#30363d] rounded-md focus:outline-none focus:ring-2 focus:ring-[#e64a90]">
+                <textarea placeholder="Your Message*" rows="4" class="w-full px-4 py-3 bg-[#161b22] border border-[#30363d] rounded-md focus:outline-none focus:ring-2 focus:ring-[#e64a90]"></textarea>
+                <button type="submit" class="w-full px-6 py-3 text-white font-medium rounded-md btn-primary">Submit your information now</button>
+            </form>
+            <p class="text-md text-gray-400 mt-4">
+                <a href="mailto:marketing@mlclouddesignlabs.com" class="hover:underline">marketing@mlclouddesignlabs.com</a>
+            </p>
+            <p class="text-md text-gray-400">
+                +1-416-731-1485
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-400 text-sm border-t border-[#30363d] mt-12">
+        <p>&copy; 2024 ML Cloud Design Labs Inc. All rights reserved.</p>
+        <p>2016-565 Sherbourne Street Toronto M4X1W7</p>
+        <p>1129-120 Eglinton Business Center  Toronto M4P 1E2</p>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
